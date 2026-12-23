@@ -43,7 +43,7 @@ function HeroShowcase({ reduced, gl, onSelect }) {
   return (
     <div className="agr-box agr-tape agr-hero relative p-2.5" style={{ rotate: "1deg" }}>
       <div className="relative h-[300px] overflow-hidden rounded-xl border-2 border-ink sm:h-[420px]">
-        {gl ? <SceneCanvas practiceId={id} values={DEFAULTS[id]} ui={ui} resetKey={id} dpr={[1, 1.4]} /> : <NoWebGL />}
+        {gl ? <SceneCanvas practiceId={id} values={DEFAULTS[id]} ui={ui} resetKey={id} dpr={[1, 1.4]} /> : <NoWebGL practice={p} />
       </div>
       <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
         {FEATURED.map((f) => (
